@@ -1,0 +1,101 @@
+{
+  "business_name": "Spätkauf Adanus",
+  "menu_note": "Typical Berlin Spätkauf offerings based on research",
+  "categories": [
+    {
+      "name": "Getränke / Beverages",
+      "items": [
+        {
+          "name": "Bier / Beer",
+          "description": "Local and international beer selection",
+          "price_range": "€0.80 - €2.00",
+          "popular_brands": ["Berliner Pilsner", "Becks", "Corona", "Augustiner"]
+        },
+        {
+          "name": "Wein / Wine",
+          "description": "Red, white, and rosé wine",
+          "price_range": "€3.50 - €12.00"
+        },
+        {
+          "name": "Softdrinks",
+          "description": "Cola, Fanta, Sprite, Club Mate",
+          "price_range": "€1.00 - €2.50"
+        },
+        {
+          "name": "Kaffee / Coffee",
+          "description": "Fresh brewed coffee to go",
+          "price_range": "€1.50 - €2.50"
+        },
+        {
+          "name": "Wasser / Water",
+          "description": "Still and sparkling water",
+          "price_range": "€0.80 - €1.50"
+        }
+      ]
+    },
+    {
+      "name": "Snacks & Lebensmittel / Food",
+      "items": [
+        {
+          "name": "Chips & Knabbereien",
+          "description": "Wide selection of chips and snacks",
+          "price_range": "€1.00 - €3.00"
+        },
+        {
+          "name": "Süßigkeiten / Candy",
+          "description": "Chocolate, gummy bears, and sweets",
+          "price_range": "€0.50 - €2.50"
+        },
+        {
+          "name": "Instant-Gerichte",
+          "description": "Quick meals and instant noodles",
+          "price_range": "€1.50 - €4.00"
+        },
+        {
+          "name": "Eis / Ice Cream",
+          "description": "Ice cream selection",
+          "price_range": "€1.00 - €3.50"
+        }
+      ]
+    },
+    {
+      "name": "Tabakwaren / Tobacco",
+      "items": [
+        {
+          "name": "Zigaretten / Cigarettes",
+          "description": "Various brands",
+          "note": "Age verification required (18+)"
+        },
+        {
+          "name": "Tabak / Rolling Tobacco",
+          "description": "Loose tobacco and rolling papers"
+        }
+      ]
+    },
+    {
+      "name": "Sonstiges / Other",
+      "items": [
+        {
+          "name": "Zeitungen / Newspapers",
+          "description": "Daily newspapers and magazines"
+        },
+        {
+          "name": "Täglicher Bedarf",
+          "description": "Essential daily items and toiletries"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "name": "GLS PaketShop",
+      "description": "Drop off and pick up GLS parcels"
+    },
+    {
+      "name": "DPD Pickup Paketshop",
+      "description": "Pick up DPD deliveries"
+    }
+  ],
+  "payment_methods": ["Cash", "EC-Card (typical for German Spätis)"],
+  "special_note": "Prices are estimated based on typical Berlin Spätkauf pricing. Actual prices may vary."
+}

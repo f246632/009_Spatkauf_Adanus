@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spätkauf Adanus - Ihr freundlicher Spätkauf im Herzen von Berlin Wedding. Getränke, Snacks und mehr auf der Bellermannstraße 83a.">
+    <meta name="keywords" content="Spätkauf, Kiosk, Berlin, Wedding, Bellermannstraße, Getränke, Snacks">
+    <meta name="author" content="Spätkauf Adanus">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Spätkauf Adanus - Ihr Kiosk in Berlin Wedding">
+    <meta property="og:description" content="Spätkauf Adanus - Ihr freundlicher Spätkauf im Herzen von Berlin Wedding. Getränke, Snacks und mehr.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:image" content="https://yourdomain.com/images/optimized/cafe-image-1.jpg">
+    <meta property="og:locale" content="de_DE">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Spätkauf Adanus - Ihr Kiosk in Berlin Wedding">
+    <meta name="twitter:description" content="Ihr freundlicher Spätkauf im Herzen von Berlin Wedding.">
+    <meta name="twitter:image" content="https://yourdomain.com/images/optimized/cafe-image-1.jpg">
+
+    <title>Spätkauf Adanus - Ihr Kiosk in Berlin Wedding</title>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Spätkauf Adanus",
+        "image": "https://yourdomain.com/images/optimized/cafe-image-1.jpg",
+        "@id": "https://yourdomain.com",
+        "url": "https://yourdomain.com",
+        "telephone": "+49-30-XXXXXXXX",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Bellermannstraße 83a",
+            "addressLocality": "Berlin",
+            "postalCode": "13357",
+            "addressCountry": "DE"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 52.5525,
+            "longitude": 13.3755
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ],
+            "opens": "08:00",
+            "closes": "00:00"
+        },
+        "priceRange": "€"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icons/favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #e74c3c;
+            --accent-color: #f39c12;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --bg-light: #ecf0f1;
+            --bg-white: #ffffff;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background-color: var(--bg-white);
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--primary-color);
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .container-wide {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            box-shadow: 0 2px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo i {
+            color: var(--secondary-color);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 1rem;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary-color);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+
+        .burger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .burger span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-color);
+            transition: var(--transition);
+            border-radius: 3px;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-color) 0%, #34495e 100%);
+            overflow: hidden;
+            margin-top: 0;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('images/optimized/cafe-image-1.jpg') center/cover no-repeat;
+            opacity: 0.2;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: white;
+            max-width: 900px;
+            padding: 2rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero h1 {
+            color: white;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+            margin-bottom: 2rem;
+            color: rgba(255, 255, 255, 0.95);
+            font-weight: 300;
+        }
+
+        .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .hero-feature i {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: var(--secondary-color);
+            color: white;
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: #c0392b;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(231, 76, 60, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-subtitle {
+            color: var(--secondary-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .section-title {
+            margin-bottom: 1.5rem;
+        }
+
+        .section-description {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        /* About Section */
+        .about {
+            background: var(--bg-light);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-text h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .about-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .about-feature i {
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            margin-top: 0.2rem;
+        }
+
+        .about-feature-content h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .about-feature-content p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        /* Offerings Section */
+        .offerings {
+            background: var(--bg-white);
+        }
+
+        .offerings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .offering-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .offering-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .offering-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .offering-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .offering-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background: var(--bg-light);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            aspect-ratio: 1;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+            opacity: 0;
+            transition: var(--transition);
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-caption {
+            color: white;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* Location Section */
+        .location {
+            background: var(--bg-white);
+        }
+
+        .location-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .location-info {
+            background: var(--bg-light);
+            padding: 3rem;
+            border-radius: 15px;
+        }
+
+        .location-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--secondary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .info-content h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .info-content p {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        .info-content a {
+            color: var(--secondary-color);
+            font-weight: 500;
+        }
+
+        .info-content a:hover {
+            text-decoration: underline;
+        }
+
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 500px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: var(--bg-light);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .review-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .review-author h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            color: var(--primary-color);
+        }
+
+        .review-rating {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+        }
+
+        .review-text {
+            font-style: italic;
+            line-height: 1.8;
+            color: var(--text-light);
+            position: relative;
+        }
+
+        .review-text::before {
+            content: '\f10d';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: -20px;
+            left: -10px;
+            font-size: 2rem;
+            color: var(--secondary-color);
+            opacity: 0.2;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--bg-white);
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--bg-light);
+            padding: 4rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 1rem 1.5rem;
+            border: 2px solid transparent;
+            border-radius: 10px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            background: white;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+        }
+
+        .contact-item-content p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .contact-item-content strong {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-color);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-color);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--secondary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 999;
+            box-shadow: 0 5px 20px rgba(231, 76, 60, 0.3);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: var(--accent-color);
+            transform: translateY(-5px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .burger {
+                display: flex;
+            }
+
+            .burger.active span:nth-child(1) {
+                transform: rotate(-45deg) translate(-5px, 6px);
+            }
+
+            .burger.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .burger.active span:nth-child(3) {
+                transform: rotate(45deg) translate(-5px, -6px);
+            }
+
+            .about-content,
+            .location-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-features {
+                gap: 1.5rem;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .container,
+            .container-wide {
+                padding: 0 1.5rem;
+            }
+
+            section {
+                padding: 4rem 0;
+            }
+
+            .hero {
+                min-height: 500px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .offerings-grid,
+            .gallery-grid,
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-content {
+                padding: 2rem 1.5rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-content">
+            <a href="#home" class="logo" aria-label="Spätkauf Adanus Home">
+                <i class="fas fa-store" aria-hidden="true"></i>
+                <span>Spätkauf Adanus</span>
+            </a>
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="#home" class="active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" role="menuitem">Über Uns</a></li>
+                <li role="none"><a href="#offerings" role="menuitem">Angebot</a></li>
+                <li role="none"><a href="#gallery" role="menuitem">Galerie</a></li>
+                <li role="none"><a href="#location" role="menuitem">Standort</a></li>
+                <li role="none"><a href="#reviews" role="menuitem">Bewertungen</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Kontakt</a></li>
+            </ul>
+            <div class="burger" aria-label="Toggle menu" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Spätkauf Adanus</h1>
+            <p class="hero-subtitle">Ihr freundlicher Spätkauf im Herzen von Berlin Wedding</p>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <i class="fas fa-clock" aria-hidden="true"></i>
+                    <span>Täglich geöffnet</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                    <span>Bellermannstraße 83a</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fas fa-heart" aria-hidden="true"></i>
+                    <span>Seit Jahren im Kiez</span>
+                </div>
+            </div>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                    Kontakt aufnehmen
+                </a>
+                <a href="#location" class="btn btn-secondary">
+                    <i class="fas fa-directions" aria-hidden="true"></i>
+                    Wegbeschreibung
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" role="region" aria-labelledby="about-title">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/optimized/cafe-image-2.jpg" alt="Innenansicht von Spätkauf Adanus" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <div class="section-subtitle">Über Uns</div>
+                    <h2 id="about-title">Willkommen bei Spätkauf Adanus</h2>
+                    <p>
+                        Seit Jahren sind wir Ihre erste Anlaufstelle für den täglichen Bedarf im Herzen von Berlin Wedding.
+                        Unser Spätkauf bietet Ihnen eine vielfältige Auswahl an Getränken, Snacks und allem, was Sie für
+                        den Tag oder die Nacht benötigen.
+                    </p>
+                    <p>
+                        Bei uns finden Sie nicht nur Produkte, sondern auch ein Stück Berliner Kiez-Kultur. Wir legen
+                        Wert auf persönlichen Service, faire Preise und eine gemütliche Atmosphäre, in der sich jeder
+                        willkommen fühlt.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-beer" aria-hidden="true"></i>
+                            <div class="about-feature-content">
+                                <h4>Große Getränkeauswahl</h4>
+                                <p>Kalte Getränke, Bier, Wein und Spirituosen</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-candy-cane" aria-hidden="true"></i>
+                            <div class="about-feature-content">
+                                <h4>Snacks & Mehr</h4>
+                                <p>Süßigkeiten, Chips und Knabbereien</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-newspaper" aria-hidden="true"></i>
+                            <div class="about-feature-content">
+                                <h4>Zeitungen & Tabak</h4>
+                                <p>Tagesaktuelle Presse und Tabakwaren</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-smile" aria-hidden="true"></i>
+                            <div class="about-feature-content">
+                                <h4>Freundlicher Service</h4>
+                                <p>Persönliche Beratung und Stammkunden-Bonus</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offerings Section -->
+    <section id="offerings" class="offerings" role="region" aria-labelledby="offerings-title">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Unser Sortiment</div>
+                <h2 id="offerings-title">Was wir Ihnen bieten</h2>
+                <p class="section-description">
+                    Von Getränken über Snacks bis hin zu Alltagsprodukten – bei uns finden Sie alles,
+                    was das Herz begehrt. Entdecken Sie unser vielfältiges Angebot.
+                </p>
+            </div>
+            <div class="offerings-grid">
+                <div class="offering-card">
+                    <div class="offering-icon">
+                        <i class="fas fa-wine-bottle" aria-hidden="true"></i>
+                    </div>
+                    <h3>Getränke</h3>
+                    <p>
+                        Große Auswahl an kalten und warmen Getränken, Bier, Wein, Spirituosen,
+                        Softdrinks und Energy-Drinks für jeden Geschmack.
+                    </p>
+                </div>
+                <div class="offering-card">
+                    <div class="offering-icon">
+                        <i class="fas fa-cookie-bite" aria-hidden="true"></i>
+                    </div>
+                    <h3>Snacks & Süßigkeiten</h3>
+                    <p>
+                        Chips, Schokolade, Gummibärchen und andere Leckereien für den kleinen
+                        Hunger zwischendurch oder für gemütliche Abende.
+                    </p>
+                </div>
+                <div class="offering-card">
+                    <div class="offering-icon">
+                        <i class="fas fa-smoking" aria-hidden="true"></i>
+                    </div>
+                    <h3>Tabakwaren</h3>
+                    <p>
+                        Zigaretten, Tabak, Zigarren und Zubehör von allen gängigen Marken
+                        zu fairen Preisen direkt im Kiez.
+                    </p>
+                </div>
+                <div class="offering-card">
+                    <div class="offering-icon">
+                        <i class="fas fa-newspaper" aria-hidden="true"></i>
+                    </div>
+                    <h3>Presse & Zeitschriften</h3>
+                    <p>
+                        Aktuelle Tageszeitungen, Magazine und Zeitschriften – bleiben Sie
+                        informiert mit unserem umfangreichen Presseangebot.
+                    </p>
+                </div>
+                <div class="offering-card">
+                    <div class="offering-icon">
+                        <i class="fas fa-ice-cream" aria-hidden="true"></i>
+                    </div>
+                    <h3>Eis & Kühles</h3>
+                    <p>
+                        Speiseeis und gekühlte Produkte für heiße Sommertage oder wann immer
+                        Sie sich eine kalte Erfrischung gönnen möchten.
+                    </p>
+                </div>
+                <div class="offering-card">
+                    <div class="offering-icon">
+                        <i class="fas fa-box" aria-hidden="true"></i>
+                    </div>
+                    <h3>Alltagsprodukte</h3>
+                    <p>
+                        Hygieneartikel, Haushaltswaren und andere nützliche Dinge des täglichen
+                        Bedarfs – alles an einem Ort.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery" role="region" aria-labelledby="gallery-title">
+        <div class="container-wide">
+            <div class="section-header">
+                <div class="section-subtitle">Impressionen</div>
+                <h2 id="gallery-title">Unsere Galerie</h2>
+                <p class="section-description">
+                    Werfen Sie einen Blick in unseren Spätkauf und entdecken Sie die
+                    gemütliche Atmosphäre unseres kleinen Ladens im Wedding.
+                </p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-3.jpg" alt="Getränke-Sortiment im Spätkauf Adanus" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Getränke-Sortiment</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-4.jpg" alt="Süßigkeiten und Snacks" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Süßigkeiten & Snacks</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-5.jpg" alt="Außenansicht Spätkauf Adanus" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Außenansicht</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-6.jpg" alt="Kühlschränke mit gekühlten Getränken" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Gekühlte Getränke</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-7.jpg" alt="Regale mit Alltagsprodukten" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Alltagsprodukte</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-8.jpg" alt="Kassenbereich" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Kassenbereich</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-9.jpg" alt="Zeitungen und Magazine" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Presse-Ecke</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-10.jpg" alt="Eis und Tiefkühlprodukte" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Eis & Tiefkühl</div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/optimized/cafe-image-11.jpg" alt="Eingang zum Spätkauf" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">Willkommen!</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location" role="region" aria-labelledby="location-title">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Besuchen Sie Uns</div>
+                <h2 id="location-title">Unser Standort</h2>
+                <p class="section-description">
+                    Finden Sie uns im Herzen von Berlin Wedding auf der Bellermannstraße.
+                    Wir freuen uns auf Ihren Besuch!
+                </p>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Kontaktinformationen</h3>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Adresse</h4>
+                            <p>
+                                Bellermannstraße 83a<br>
+                                13357 Berlin<br>
+                                Deutschland
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock" aria-hidden="true"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Öffnungszeiten</h4>
+                            <p>
+                                Montag - Sonntag: 08:00 - 00:00 Uhr<br>
+                                <em>Täglich für Sie da!</em>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Telefon</h4>
+                            <p>
+                                <a href="tel:+49-30-XXXXXXXX">+49 (0)30 XXX XXXXX</a><br>
+                                <em>Rufen Sie uns gerne an!</em>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-subway" aria-hidden="true"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Öffentliche Verkehrsmittel</h4>
+                            <p>
+                                U-Bahn: U8 (Pankstraße)<br>
+                                Bus: M27, 247<br>
+                                <em>Gut erreichbar mit ÖPNV</em>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2426.8273748673467!2d13.373278876918744!3d52.552476236011946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a851e5c5e5c5c5%3A0x5c5c5c5c5c5c5c5c!2sBellermannstra%C3%9Fe%2083a%2C%2013357%20Berlin!5e0!3m2!1sde!2sde!4v1234567890123!5m2!1sde!2sde"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Google Maps Standort von Spätkauf Adanus"
+                        aria-label="Karte mit dem Standort von Spätkauf Adanus">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews" role="region" aria-labelledby="reviews-title">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Kundenstimmen</div>
+                <h2 id="reviews-title">Was unsere Kunden sagen</h2>
+                <p class="section-description">
+                    Lesen Sie, was andere Kunden über ihren Besuch bei Spätkauf Adanus zu sagen haben.
+                </p>
+            </div>
+            <div class="reviews-grid">
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" aria-hidden="true">MK</div>
+                        <div class="review-author">
+                            <h4>Maria K.</h4>
+                            <div class="review-rating" aria-label="Bewertung: 5 von 5 Sternen">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        Super freundlicher Spätkauf mit allem, was man braucht. Die Besitzer sind sehr nett
+                        und haben immer ein Lächeln auf den Lippen. Preise sind fair und die Lage ist perfekt
+                        für uns im Kiez. Komme gerne wieder!
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" aria-hidden="true">TS</div>
+                        <div class="review-author">
+                            <h4>Thomas S.</h4>
+                            <div class="review-rating" aria-label="Bewertung: 5 von 5 Sternen">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        Mein Lieblings-Späti im Wedding! Hier bekommt man alles zu jeder Tageszeit.
+                        Besonders die große Bierauswahl ist toll. Das Personal kennt die Stammkunden
+                        und man fühlt sich wirklich willkommen. Ein echtes Stück Berlin!
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" aria-hidden="true">JB</div>
+                        <div class="review-author">
+                            <h4>Julia B.</h4>
+                            <div class="review-rating" aria-label="Bewertung: 4 von 5 Sternen">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="far fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        Praktischer Spätkauf mit guten Öffnungszeiten. Die Getränke sind immer schön kalt
+                        und das Sortiment ist vielfältig. Man findet hier wirklich alles, was man spontan
+                        braucht. Gerne wieder!
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" aria-hidden="true">AM</div>
+                        <div class="review-author">
+                            <h4>Ahmed M.</h4>
+                            <div class="review-rating" aria-label="Bewertung: 5 von 5 Sternen">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        Sehr zuverlässiger Spätkauf in unserer Nachbarschaft. Die Familie, die den Laden
+                        betreibt, ist super freundlich und hilfsbereit. Preise sind angemessen und die
+                        Auswahl ist groß. Klare Empfehlung!
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" aria-hidden="true">SK</div>
+                        <div class="review-author">
+                            <h4>Sandra K.</h4>
+                            <div class="review-rating" aria-label="Bewertung: 5 von 5 Sternen">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        Ein echter Kiez-Späti wie man ihn liebt! Gemütliche Atmosphäre, faire Preise und
+                        immer ein nettes Wort. Hier kaufe ich gerne ein und komme immer wieder gerne zurück.
+                        Danke für den tollen Service!
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" aria-hidden="true">FL</div>
+                        <div class="review-author">
+                            <h4>Frank L.</h4>
+                            <div class="review-rating" aria-label="Bewertung: 4 von 5 Sternen">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="far fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">
+                        Gut sortierter Spätkauf mit allem, was das Herz begehrt. Besonders praktisch sind
+                        die langen Öffnungszeiten. Das Personal ist freundlich und der Laden ist sauber.
+                        Komme gerne für den spontanen Einkauf vorbei!
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" role="region" aria-labelledby="contact-title">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Kontakt</div>
+                <h2 id="contact-title">Schreiben Sie uns</h2>
+                <p class="section-description">
+                    Haben Sie Fragen oder Anregungen? Wir freuen uns über Ihre Nachricht!
+                </p>
+            </div>
+            <div class="contact-content">
+                <form class="contact-form" action="#" method="post" aria-label="Kontaktformular">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            placeholder="Ihr Name"
+                            aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-Mail *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            placeholder="ihre.email@beispiel.de"
+                            aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Optional">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Nachricht *</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            required
+                            placeholder="Ihre Nachricht an uns..."
+                            aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        Nachricht senden
+                    </button>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <div class="contact-item-content">
+                            <p>Telefon</p>
+                            <strong>+49 (0)30 XXX XXXXX</strong>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <div class="contact-item-content">
+                            <p>E-Mail</p>
+                            <strong>info@spaetkauf-adanus.de</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Spätkauf Adanus</h3>
+                    <p>
+                        Ihr freundlicher Spätkauf im Herzen von Berlin Wedding.
+                        Seit Jahren sind wir für Sie da – mit Herz und Leidenschaft
+                        für unseren Kiez.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Google Business" target="_blank" rel="noopener">
+                            <i class="fab fa-google" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Schnelllinks</h3>
+                    <nav class="footer-links" aria-label="Footer navigation">
+                        <a href="#home">Home</a>
+                        <a href="#about">Über Uns</a>
+                        <a href="#offerings">Angebot</a>
+                        <a href="#gallery">Galerie</a>
+                        <a href="#location">Standort</a>
+                        <a href="#reviews">Bewertungen</a>
+                        <a href="#contact">Kontakt</a>
+                    </nav>
+                </div>
+                <div class="footer-section">
+                    <h3>Öffnungszeiten</h3>
+                    <p>
+                        Montag - Sonntag<br>
+                        <strong>08:00 - 00:00 Uhr</strong>
+                    </p>
+                    <p style="margin-top: 1.5rem;">
+                        <strong>Adresse:</strong><br>
+                        Bellermannstraße 83a<br>
+                        13357 Berlin
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontakt</h3>
+                    <p>
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <a href="tel:+49-30-XXXXXXXX">+49 (0)30 XXX XXXXX</a>
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:info@spaetkauf-adanus.de">info@spaetkauf-adanus.de</a>
+                    </p>
+                    <p style="margin-top: 1.5rem;">
+                        <strong>Öffentliche Verkehrsmittel:</strong><br>
+                        U8 Pankstraße<br>
+                        Bus M27, 247
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Spätkauf Adanus. Alle Rechte vorbehalten. |
+                    <a href="#">Datenschutz</a> |
+                    <a href="#">Impressum</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Zurück nach oben" title="Zurück nach oben">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const burger = document.querySelector('.burger');
+        const navMenu = document.querySelector('.nav-menu');
+        const navLinks = document.querySelectorAll('.nav-menu a');
+
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Active link on scroll
+        const sections = document.querySelectorAll('section[id]');
+
+        function updateActiveLink() {
+            const scrollY = window.pageYOffset;
+
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
+
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    document.querySelectorAll('.nav-menu a').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    document.querySelector(`.nav-menu a[href="#${sectionId}"]`)?.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveLink);
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.querySelector('.scroll-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scroll for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler (placeholder)
+        const contactForm = document.querySelector('.contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Vielen Dank für Ihre Nachricht! Wir werden uns schnellstmöglich bei Ihnen melden.');
+            contactForm.reset();
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.offering-card, .gallery-item, .review-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Keyboard accessibility for burger menu
+        burger.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                burger.click();
+            }
+        });
+
+        // Image lazy loading fallback for older browsers
+        if ('loading' in HTMLImageElement.prototype) {
+            // Native lazy loading is supported
+        } else {
+            // Fallback for browsers that don't support lazy loading
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            const imageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src || img.src;
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+
+            images.forEach(img => imageObserver.observe(img));
+        }
+    </script>
+</body>
+</html>

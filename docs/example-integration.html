@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spätkauf Adanus - Ihr freundlicher Spätkauf in Berlin">
+  <title>Spätkauf Adanus - Beispiel Integration</title>
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <!-- Interactive Features Styles -->
+  <link rel="stylesheet" href="../css/interactions.css">
+
+  <style>
+    /* Demo styles - replace with your actual styles.css */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #e63946;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #e63946;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      color: #e63946;
+    }
+
+    .products-grid,
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .product-item,
+    .gallery-item {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-item:hover,
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+
+    .product-item img,
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product-item h3,
+    .product-item p {
+      padding: 1rem;
+    }
+
+    .reviews-carousel {
+      background: #f8f9fa;
+      border-radius: 12px;
+      padding: 3rem 2rem;
+      margin-top: 2rem;
+    }
+
+    .review-item {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .review-item p {
+      font-size: 1.25rem;
+      font-style: italic;
+      margin-bottom: 1rem;
+    }
+
+    .review-item cite {
+      font-weight: bold;
+      color: #e63946;
+    }
+
+    .map-container {
+      margin-top: 2rem;
+      height: 450px;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .contact-form {
+      max-width: 600px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .contact-form div {
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.3s ease;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: #e63946;
+    }
+
+    .contact-form textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 1rem;
+      background: #e63946;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.1s ease;
+    }
+
+    .contact-form button:hover {
+      background: #d62839;
+    }
+
+    .contact-form button:active {
+      transform: scale(0.98);
+    }
+
+    .contact-form button:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      nav.desktop {
+        display: none;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+      }
+
+      section {
+        padding: 2rem 1rem;
+      }
+    }
+
+    @media (min-width: 769px) {
+      .mobile-menu-toggle {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip Link for Accessibility (auto-generated by AccessibilityEnhancer) -->
+  <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+  <!-- Header with Scroll Effects -->
+  <header class="header">
+    <div class="logo">🏪 Spätkauf Adanus</div>
+
+    <!-- Mobile Menu Toggle Button -->
+    <button class="mobile-menu-toggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <!-- Navigation (works for both mobile and desktop) -->
+    <nav class="desktop mobile-menu">
+      <a href="#home">Home</a>
+      <a href="#products">Produkte</a>
+      <a href="#gallery">Galerie</a>
+      <a href="#reviews">Bewertungen</a>
+      <a href="#location">Standort</a>
+      <a href="#contact">Kontakt</a>
+    </nav>
+
+    <!-- Menu Overlay for Mobile -->
+    <div class="menu-overlay"></div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section with Fade-In Animation -->
+    <section id="home" class="hero fade-in">
+      <h1>Willkommen bei Spätkauf Adanus</h1>
+      <p>Ihr freundlicher Spätkauf in Berlin</p>
+      <p style="margin-top: 1rem; opacity: 0.9;">Öffnungszeiten: Täglich 10:00 - 22:00 Uhr</p>
+    </section>
+
+    <!-- Products Section with Slide-In Animation and Lazy Loading -->
+    <section id="products" class="slide-in" data-delay="100">
+      <h2>Unsere Produkte</h2>
+      <div class="products-grid">
+        <div class="product-item" data-animate="slide-left" data-delay="0">
+          <img data-src="https://via.placeholder.com/300x200/667eea/ffffff?text=Getränke"
+               alt="Getränke"
+               loading="lazy">
+          <h3>Getränke</h3>
+          <p>Große Auswahl an Bieren, Weinen und Erfrischungsgetränken</p>
+        </div>
+
+        <div class="product-item" data-animate="slide-left" data-delay="100">
+          <img data-src="https://via.placeholder.com/300x200/764ba2/ffffff?text=Snacks"
+               alt="Snacks"
+               loading="lazy">
+          <h3>Snacks</h3>
+          <p>Chips, Nüsse, Schokolade und mehr</p>
+        </div>
+
+        <div class="product-item" data-animate="slide-left" data-delay="200">
+          <img data-src="https://via.placeholder.com/300x200/f093fb/ffffff?text=Tabak"
+               alt="Tabakwaren"
+               loading="lazy">
+          <h3>Tabakwaren</h3>
+          <p>Zigaretten und Tabakprodukte</p>
+        </div>
+
+        <div class="product-item" data-animate="slide-left" data-delay="300">
+          <img data-src="https://via.placeholder.com/300x200/4facfe/ffffff?text=Lebensmittel"
+               alt="Lebensmittel"
+               loading="lazy">
+          <h3>Lebensmittel</h3>
+          <p>Grundnahrungsmittel für den täglichen Bedarf</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section with Lightbox -->
+    <section id="gallery">
+      <h2>Galerie</h2>
+      <p style="text-align: center; margin-bottom: 2rem;">Klicken Sie auf ein Bild für die Vollansicht</p>
+
+      <div class="gallery" data-gallery>
+        <img src="https://via.placeholder.com/300x200/e63946/ffffff?text=Bild+1"
+             data-lightbox-src="https://via.placeholder.com/1200x800/e63946/ffffff?text=Vollbild+1"
+             alt="Unser Laden von außen"
+             data-caption="Spätkauf Adanus - Außenansicht"
+             loading="lazy">
+
+        <img src="https://via.placeholder.com/300x200/f77f00/ffffff?text=Bild+2"
+             data-lightbox-src="https://via.placeholder.com/1200x800/f77f00/ffffff?text=Vollbild+2"
+             alt="Getränkebereich"
+             data-caption="Unser umfangreicher Getränkebereich"
+             loading="lazy">
+
+        <img src="https://via.placeholder.com/300x200/06d6a0/ffffff?text=Bild+3"
+             data-lightbox-src="https://via.placeholder.com/1200x800/06d6a0/ffffff?text=Vollbild+3"
+             alt="Snackauswahl"
+             data-caption="Große Auswahl an Snacks und Süßigkeiten"
+             loading="lazy">
+
+        <img src="https://via.placeholder.com/300x200/118ab2/ffffff?text=Bild+4"
+             data-lightbox-src="https://via.placeholder.com/1200x800/118ab2/ffffff?text=Vollbild+4"
+             alt="Frische Produkte"
+             data-caption="Täglich frische Produkte"
+             loading="lazy">
+
+        <img src="https://via.placeholder.com/300x200/073b4c/ffffff?text=Bild+5"
+             data-lightbox-src="https://via.placeholder.com/1200x800/073b4c/ffffff?text=Vollbild+5"
+             alt="Kassenbereich"
+             data-caption="Freundlicher Service an der Kasse"
+             loading="lazy">
+
+        <img src="https://via.placeholder.com/300x200/ef476f/ffffff?text=Bild+6"
+             data-lightbox-src="https://via.placeholder.com/1200x800/ef476f/ffffff?text=Vollbild+6"
+             alt="Besondere Angebote"
+             data-caption="Wöchentlich wechselnde Angebote"
+             loading="lazy">
+      </div>
+
+      <p style="text-align: center; margin-top: 2rem; color: #666;">
+        💡 Tipp: Nutzen Sie Pfeiltasten zur Navigation, + und - zum Zoomen
+      </p>
+    </section>
+
+    <!-- Reviews Carousel Section -->
+    <section id="reviews">
+      <h2>Kundenbewertungen</h2>
+
+      <div class="reviews-carousel" data-carousel="reviews">
+        <div class="carousel-track">
+          <div class="review-item" data-slide>
+            <p>"Toller Service und große Auswahl! Der freundlichste Spätkauf in der Nachbarschaft."</p>
+            <cite>- Maria Schmidt</cite>
+            <div style="margin-top: 0.5rem; color: #f39c12;">★★★★★</div>
+          </div>
+
+          <div class="review-item" data-slide>
+            <p>"Immer hilfsbereit und die Preise sind fair. Komme gerne wieder!"</p>
+            <cite>- Thomas Müller</cite>
+            <div style="margin-top: 0.5rem; color: #f39c12;">★★★★★</div>
+          </div>
+
+          <div class="review-item" data-slide>
+            <p>"Perfekt für den schnellen Einkauf zwischendurch. Alles was man braucht."</p>
+            <cite>- Anna Weber</cite>
+            <div style="margin-top: 0.5rem; color: #f39c12;">★★★★☆</div>
+          </div>
+
+          <div class="review-item" data-slide>
+            <p>"Sehr gute Auswahl an Getränken und die Öffnungszeiten sind super!"</p>
+            <cite>- Michael Koch</cite>
+            <div style="margin-top: 0.5rem; color: #f39c12;">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <p style="text-align: center; margin-top: 2rem; color: #666;">
+        💡 Carousel pausiert beim Überfahren mit der Maus
+      </p>
+    </section>
+
+    <!-- Location Section with Interactive Map -->
+    <section id="location" data-animate="fade-in">
+      <h2>Besuchen Sie uns</h2>
+      <p style="text-align: center; margin-bottom: 1rem;">
+        📍 Musterstraße 123, 10115 Berlin<br>
+        📞 Tel: +49 30 12345678<br>
+        ⏰ Mo-So: 10:00 - 22:00 Uhr
+      </p>
+
+      <div class="map-container" data-address="Musterstraße 123, 10115 Berlin">
+        <!-- Replace with actual Google Maps embed -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2427.5820987654321!2d13.4050!3d52.5200!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTLCsDMxJzEyLjAiTiAxM8KwMjQnMTguMCJF!5e0!3m2!1sen!2sde!4v1234567890"
+          width="100%"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <p style="text-align: center; margin-top: 1rem; color: #666;">
+        💡 Klicken Sie auf die Karte, um sie zu aktivieren
+      </p>
+    </section>
+
+    <!-- Contact Form with Validation -->
+    <section id="contact" data-animate="slide-in" data-delay="200">
+      <h2>Kontaktieren Sie uns</h2>
+
+      <form class="contact-form" data-validate action="/api/contact" method="POST">
+        <div>
+          <label for="name">Name *</label>
+          <input type="text"
+                 id="name"
+                 name="name"
+                 required
+                 minlength="2"
+                 placeholder="Ihr vollständiger Name">
+        </div>
+
+        <div>
+          <label for="email">E-Mail-Adresse *</label>
+          <input type="email"
+                 id="email"
+                 name="email"
+                 required
+                 placeholder="ihre.email@beispiel.de">
+        </div>
+
+        <div>
+          <label for="phone">Telefonnummer</label>
+          <input type="tel"
+                 id="phone"
+                 name="phone"
+                 placeholder="+49 30 12345678">
+        </div>
+
+        <div>
+          <label for="subject">Betreff *</label>
+          <input type="text"
+                 id="subject"
+                 name="subject"
+                 required
+                 minlength="3"
+                 placeholder="Worum geht es?">
+        </div>
+
+        <div>
+          <label for="message">Ihre Nachricht *</label>
+          <textarea id="message"
+                    name="message"
+                    required
+                    minlength="10"
+                    placeholder="Schreiben Sie uns Ihre Nachricht..."></textarea>
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="display: flex; align-items: center; font-weight: normal;">
+            <input type="checkbox" required style="width: auto; margin-right: 0.5rem;">
+            Ich stimme der Verarbeitung meiner Daten gemäß der Datenschutzerklärung zu *
+          </label>
+        </div>
+
+        <button type="submit">Nachricht senden</button>
+      </form>
+
+      <p style="text-align: center; margin-top: 2rem; color: #666;">
+        💡 Alle Felder mit * sind Pflichtfelder. Echtzeit-Validierung bei Eingabe.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <p>&copy; 2024 Spätkauf Adanus. Alle Rechte vorbehalten.</p>
+      <p style="margin-top: 0.5rem;">
+        <a href="#datenschutz" style="color: white; margin: 0 1rem;">Datenschutz</a>
+        <a href="#impressum" style="color: white; margin: 0 1rem;">Impressum</a>
+        <a href="#agb" style="color: white; margin: 0 1rem;">AGB</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Modules -->
+  <script src="../js/main.js" type="module"></script>
+  <script src="../js/gallery.js" type="module"></script>
+
+  <!-- Optional: Polyfills for older browsers -->
+  <!--
+  <script nomodule src="https://polyfill.io/v3/polyfill.min.js?features=IntersectionObserver,smoothscroll,fetch"></script>
+  -->
+
+  <script>
+    // Optional: Track when all features are loaded
+    window.addEventListener('load', () => {
+      console.log('✓ All interactive features loaded');
+      console.log('✓ Smooth scrolling active');
+      console.log('✓ Mobile menu ready');
+      console.log('✓ Gallery lightbox ready');
+      console.log('✓ Lazy loading active');
+      console.log('✓ Form validation ready');
+      console.log('✓ Scroll animations ready');
+      console.log('✓ Review carousel active');
+      console.log('✓ Accessibility features enabled');
+    });
+
+    // Optional: Custom event listener example
+    document.addEventListener('animated', (e) => {
+      console.log('Element animated:', e.detail.element);
+    });
+  </script>
+</body>
+</html>

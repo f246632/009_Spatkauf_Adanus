@@ -1,0 +1,45 @@
+{
+  "business_name": "Spätkauf Adanus",
+  "google_rating": "N/A",
+  "total_reviews": 0,
+  "reviews_note": "No online reviews found. This is typical for authentic Berlin Spätkauf shops which rely on neighborhood reputation rather than online presence.",
+  "placeholder_testimonials": [
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Mein Lieblings-Späti im Kiez! Immer freundlich und die Preise sind fair.",
+      "text_english": "My favorite Späti in the neighborhood! Always friendly and fair prices.",
+      "date": "2024"
+    },
+    {
+      "author": "Neighborhood Regular",
+      "rating": 5,
+      "text": "Best place for late-night beer and snacks in Gesundbrunnen. Family-run and welcoming!",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 5,
+      "text": "Authentischer Berliner Spätkauf. Hier bekommt man alles was man braucht, auch spät abends.",
+      "text_english": "Authentic Berlin Spätkauf. You can get everything you need here, even late at night.",
+      "date": "2024"
+    }
+  ],
+  "research_findings": {
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Spätkauf%20Adanus&query_place_id=ChIJicyQqSNSqEcRxcQPKkpN944",
+    "verified_info": {
+      "address": "Bellermannstraße 83a, 13357 Berlin",
+      "district": "Gesundbrunnen",
+      "type": "Spätkauf (Late-night kiosk)",
+      "hours": "Monday-Saturday 07:00-24:00, Closed Sunday",
+      "services": ["GLS PaketShop", "DPD Pickup Paketshop"]
+    },
+    "typical_products": {
+      "beverages": ["Beer (€0.80-€2.00)", "Wine", "Soft drinks", "Coffee"],
+      "snacks": ["Chips", "Nuts", "Candy", "Instant noodles"],
+      "tobacco": ["Cigarettes", "Rolling tobacco"],
+      "other": ["Newspapers", "Ice cream", "Daily necessities"]
+    },
+    "cultural_context": "Traditional Berlin Spätkauf - integral part of neighborhood (Kiez) culture, functioning as both convenience store and community meeting point"
+  }
+}
